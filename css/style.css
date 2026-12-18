@@ -1,0 +1,24 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e6e6db;
+    color: #cf9292;
+}
+
+h1, h2 {
+    color: #837ce3;
+}
+
+.projet {
+    border:21px solid #7dd3eb;
+    margin: 20px;
+    padding: 15px;
+    border-radius: 5px;
+    display: grid;
+}
+
+nav li {
+    display: inline-block;
+    margin-right: 15px;
+
+}
+
