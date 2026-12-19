@@ -144,6 +144,14 @@ header {
 
 .lien-projet {
   margin-top: auto;
+  color: var(--blanc);
+  text-decoration: none;
+  padding: 8px 20px;
+}
+
+.lien-projet:hover {
+  color: var(--blanc);
+  background-color: var(--bleu-fonce);
 }
 
 
