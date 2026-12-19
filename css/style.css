@@ -88,15 +88,24 @@ header {
 }
 
 
+
+.navbar .drawer-body {
+  display: flex;
+  justify-content: flex-end;
+}
+
+
+
+
 .presentation .row {
   align-items: center;
 }
 
 .photo {
   width: 220px;
-  border-radius: 50%;
   border: 4px solid var(--bleu);
 }
+
 
 .accroche {
   font-size: 1.25rem;
@@ -182,9 +191,13 @@ header {
 .liens-contact {
   display: grid;
   gap: 12px;
-  list-style: none;
   padding-left: 0;
 }
+
+.liens-contact li {
+  display: block;
+}
+
 
 .liens-contact a {
   display: block;
