@@ -1,58 +1,123 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Projets</title>
-  </head>
-  <body>
-    <header>
-      <h1>PROJETS.</h1>
-      <nav>
-        <ul>
-          <li><a href="index.html">Accueil</a></li>
-          <li><a href="projets.html">Projets</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </nav>
-    </header>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projets — Lissandro Casanova</title>
 
-    <main>
-      <section>
-        <p>Voici une liste de mes projets :</p>
-        <article class="projet">
-          <h3>Projet 1</h3>
-          <i>Description du projet 1.</i><br />
-          <a href="projet1.html">Voir le projet</a>
-        </article>
-        <article class="projet">
-          <h3>Projet 2</h3>
-          <b>Description du projet 2.</b>
-          <a href="projet2.html">Voir le projet</a>
-        </article>
-        <article class="projet" >
-          <h3>Projet 3</h3>
-          <b><i>Description du projet 3.</i></b
-          ><br />
-          <a href="projet3.html">Voir le projet</a>
-        </article>
-      </section>
-    </main>
+  <!-- 1. Bootstrap d'abord -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css">
+  <!-- 2. Mon style ensuite -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar md:navbar-expand bg-1">
+      <a class="navbar-brand" href="index.html">Lissandro Casanova</a>
+      <button class="btn-icon navbar-toggler" type="button"
+              data-bs-toggle="drawer" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <dialog class="drawer drawer-end" id="menu">
+        <div class="drawer-body">
+          <ul class="nav navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+            <li class="nav-item"><a class="nav-link" href="projets.html">Projets</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </dialog>
+    </nav>
+  </header>
+
+  <main class="container py-7">
 
     <h1>Mes projets</h1>
+    <p class="mb-7">Ce que j'ai construit, ce que je teste, et ce que j'ai appris en chemin.</p>
 
-    <ol>
-      <li>Projet 1</li>
-      <li>Projet 2</li>
-      <li>Projet 3</li>
-    </ol>
+    <section class="projets">
+      <h2 class="mb-5">Les projets</h2>
 
-    <ul>
-      <li><a href="index.html">Accueil</a></li>
-      <li><a href="projet.html">Projets</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
+      <div class="row">
 
-    <a href="index.html">Revenir à l'accueil</a>
-  </body>
+        <!--Squall -->
+        <div class="col-12 md:col-6 lg:col-4 mb-5">
+          <article class="card h-100 projet">
+            <div class="card-body">
+              <span class="badge theme-warning">En test</span>
+              <h3 class="card-title mt-3">Squall</h3>
+              <p class="card-text">Application mobile de suivi de blessures et de rééducation pour les sportifs de combat. Elle est en test sur iPhone avant sa sortie sur les stores.</p>
+              <p class="card-text">J'y ai appris à transformer un problème vécu en produit, à fixer des priorités et à tenir compte de la sécurité de l'utilisateur.</p>
+              <p class="card-text"><strong>Technologies :</strong> Python, React Native (Expo), Docker</p>
+              <a href="https://squall.fit" target="_blank" class="btn-solid theme-primary lien-projet">Voir le projet</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- VitrineNow -->
+        <div class="col-12 md:col-6 lg:col-4 mb-5">
+          <article class="card h-100 projet">
+            <div class="card-body">
+              <span class="badge theme-success">Lancé</span>
+              <h3 class="card-title mt-3">VitrineNow</h3>
+              <p class="card-text">Offre de création de sites pour commerces locaux, en ligne sur vitrinenow.eu.</p>
+              <p class="card-text">J'y ai appris à définir une offre, à automatiser une production et à cadrer un test commercial.</p>
+              <p class="card-text"><strong>Technologies :</strong> Python, GitHub Actions, Cloudflare Pages, Stripe</p>
+              <a href="https://vitrinenow.eu" target="_blank" class="btn-solid theme-primary lien-projet">Voir le projet</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- ce portfolio -->
+        <div class="col-12 md:col-6 lg:col-4 mb-5">
+          <article class="card h-100 projet">
+            <div class="card-body">
+              <span class="badge theme-info">Réalisé</span>
+              <h3 class="card-title mt-3">Ce portfolio</h3>
+              <p class="card-text">Site statique de trois pages, réalisé pendant le cours de développement web front-end à l'ECE.</p>
+              <p class="card-text">Il m'a appris la structure HTML, le style CSS et une interaction JavaScript simple.</p>
+              <p class="card-text"><strong>Technologies :</strong> HTML, CSS, JavaScript</p>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="mt-7">
+      <h2 class="mb-5">En résumé</h2>
+      <table class="tableau-projets">
+        <tr>
+          <th>Projet</th>
+          <th>Technologies</th>
+          <th>Statut</th>
+        </tr>
+        <tr>
+          <td>Squall</td>
+          <td>Python, React Native, Docker</td>
+          <td>En test</td>
+        </tr>
+        <tr>
+          <td>VitrineNow</td>
+          <td>Python, GitHub Actions, Cloudflare Pages, Stripe</td>
+          <td>Lancé</td>
+        </tr>
+        <tr>
+          <td>Ce portfolio</td>
+          <td>HTML, CSS, JavaScript</td>
+          <td>Réalisé</td>
+        </tr>
+      </table>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 Lissandro Casanova</p>
+  </footer>
+
+ <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.js"></script>
+  <script src="js/script.js"></script>
+</body>
 </html>
