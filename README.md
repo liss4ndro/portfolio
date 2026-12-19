@@ -1,4 +1,4 @@
-Portfolio — Lissandro Casanova
+Portfolio - Lissandro Casanova
 
 Portfolio personnel réalisé dans le cadre du cours de développement web front-end
 (Bachelor 1 IA & Data, ECE).
