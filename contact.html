@@ -1,42 +1,83 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
-  </head>
-  <body>
-    <header>
-      <h1>CONTACT.</h1>
-      <nav>
-        <ul>
-          <li><a href="index.html">Accueil</a></li>
-          <li><a href="projets.html">Projets</a></li>
-          <li><a href="contact.html">Contact</a></li>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Lissandro Casanova</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar md:navbar-expand bg-1">
+      <a class="navbar-brand" href="index.html">Lissandro Casanova</a>
+      <button class="btn-icon navbar-toggler" type="button"
+              data-bs-toggle="drawer" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <dialog class="drawer drawer-end" id="menu">
+        <div class="drawer-body">
+          <ul class="nav navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+            <li class="nav-item"><a class="nav-link" href="projets.html">Projets</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </dialog>
+    </nav>
+  </header>
+
+  <main class="container py-7">
+
+    <h1>Contact</h1>
+    <p class="mb-7">Un projet, un stage, une question ? Écris-moi, je réponds rapidement.</p>
+
+    <div class="row">
+
+      <section class="col-12 md:col-8 mb-7">
+        <h2 class="mb-5">M'écrire</h2>
+
+        <form id="contact" action="#" method="get" class="formulaire d-flex flex-column gap-5">
+
+          <div class="form-field">
+            <label for="nom" class="form-label">Votre nom</label>
+            <input type="text" class="form-control" id="nom" name="nom" required>
+          </div>
+
+          <div class="form-field">
+            <label for="email" class="form-label">Votre e-mail</label>
+            <input type="email" class="form-control" id="email" name="email" required>
+          </div>
+
+          <div class="form-field">
+            <label for="message" class="form-label">Votre message</label>
+            <textarea class="form-control" id="message" name="message" rows="5" required></textarea>
+          </div>
+
+          <button type="submit" class="btn-solid theme-primary align-self-end">Envoyer</button>
+
+        </form>
+      </section>
+
+      <section class="col-12 md:col-4">
+        <h2 class="mb-5">Mes liens</h2>
+        <ul class="liens-contact">
+          <li><a href="https://github.com/liss4ndro" target="_blank">GitHub : liss4ndro</a></li>
+          <li><a href="https://www.linkedin.com/in/lissandro-casanova" target="_blank">LinkedIn : Lissandro Casanova</a></li>
         </ul>
-      </nav>
-    </header>
+      </section>
 
-    <main>
-      <h1>Contactez-moi</h1>
-      <p>Vous pouvez me contacter via le formulaire ci-dessous :</p>
+    </div>
 
-      <form action="" method="post">
-        <label for="nom">Nom :</label><br />
-        <input type="text" id="nom" name="nom" required /><br />
+  </main>
 
-        <label for="email">Email :</label><br />
-        <input type="email" id="email" name="email" required /><br />
+  <footer>
+    <p>© 2026 Lissandro Casanova</p>
+  </footer>
 
-        <label for="message">Message :</label><br />
-        <textarea id="message" name="message" required></textarea><br />
-
-        <input type="submit" value="Envoyer" />
-      </form>
-    </main>
-
-    <footer>
-      <p>&copy; 2026 Lissandro CASANOVA. Tous droits réservés.</p>
-    </footer>
-  </body>
+  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.js"></script>
+  <script src="js/script.js"></script>
+</body>
 </html>
